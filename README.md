@@ -45,9 +45,11 @@ A full-stack task and habit tracker.
 
 **Also:** Spring Security, Spring Data JPA, Spring AI, WebSocket (STOMP), Riverpod, Thymeleaf, Flyway
 
-## GitHub activity
-![GitHub stats](./profile/stats.svg)
-![Top languages](./profile/top-langs.svg)
+## My contributions
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="./profile/snake-dark.svg" />
+  <img alt="Waleed's GitHub contribution graph" src="./profile/snake.svg" width="100%" />
+</picture>
 
 ## Let's talk
 Hiring, or have a question about one of my projects? Email me at [waleed.a.alaql@gmail.com](mailto:waleed.a.alaql@gmail.com) or find me on [LinkedIn](https://linkedin.com/in/waleed-alaql-5534b3301/).
