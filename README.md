@@ -10,36 +10,40 @@
 
 **Backend developer in Riyadh. I work mainly with Java and Spring Boot, and build mobile apps with Flutter.**
 
-I'm a Software Engineering graduate early in my career (0–2 years), and I completed a 3-month backend bootcamp at Tuwaiq Academy. I like building things people actually use.
+I'm a Software Engineering graduate early in my career (0–2 years). I interned as a software developer at ELM and completed a 3-month backend bootcamp at Tuwaiq Academy. I like building things people actually use.
 
 **I'm open to junior backend and software engineering roles.**
+
+## Experience
+**Software Developer Intern, ELM** · Riyadh · Jan–Jul 2025
+- Developed and optimized application features with Java and Spring Boot
+- Worked in an Agile/Scrum team with sprint planning and code reviews, using Jira and Bitbucket
 
 ## Projects
 
 ### [Marjaa (مرجع)](https://marjaa.site)
-My academic platform for university students: course summaries, a GPA calculator, study plans and an academic calendar.
+My academic platform for university students, with material sharing, an academic calendar, study plans and Arabic/English support.
 - 1,099 students, 922 summaries and 4,567 downloads (December 2026)
-- Secure sign-in with JWT authentication
-<!-- Add: [Code](repo link) and one problem you solved -->
+- Cut database query overhead by over 50% during peak academic periods with Redis caching
+- Java, Spring Boot, Spring Security with JWT, PostgreSQL, Redis
 
-### Monjaz
-A task and habit tracker with real-time notifications and progress analysis.
-- Spring Boot 3, Flutter, WebSocket
+### [Naseej](https://github.com/WaleedAlaql/Naseej-Application)
+An AI-powered platform where residents request the shops and services their neighborhood is missing, and investors use that verified demand. Pilot launching in Riyadh neighborhoods.
+- Claude AI screens every idea before it goes live
+- Moyasar payments, Google Places, and n8n automation with WhatsApp and Gmail
+- Java 17, Spring Boot 3, Spring Security with JWT, MySQL
 
-[Code](https://github.com/WaleedAlaql/monjaz)
-
-### Kunasha
-An Islamic knowledge and academic reference platform.
-- Spring Boot, Tailwind CSS, Redis caching
-<!-- Add: [Code](repo link) -->
-
-## What I'm working on
-**Naseej**, an AI-powered platform where residents request the shops and services their neighborhood is missing, so investors can see that demand. I'm building it with a pilot planned in Riyadh neighborhoods. [Code](https://github.com/WaleedAlaql/Naseej-Application)
+### [Monjaz](https://github.com/WaleedAlaql/monjaz)
+A full-stack task and habit tracker.
+- Real-time notifications using WebSocket (STOMP) and a scheduled job, secured with JWT
+- Spring Boot 3, PostgreSQL, Redis, Flutter, Riverpod
 
 ## Skills
 <p>
   <img src="https://skillicons.dev/icons?i=java,spring,hibernate,postgres,mysql,redis,flutter,dart,js,tailwind,docker,git,maven&perline=7" alt="Java, Spring, Hibernate, PostgreSQL, MySQL, Redis, Flutter, Dart, JavaScript, Tailwind CSS, Docker, Git, Maven" />
 </p>
+
+**Also:** Spring Security, Spring Data JPA, Spring AI, WebSocket (STOMP), Riverpod, Thymeleaf, Flyway
 
 ## GitHub activity
 ![GitHub stats](./profile/stats.svg)
